@@ -45,6 +45,7 @@ rsync -a \
   --exclude '.git/' \
   --exclude '.github/' \
   --exclude '.gitignore' \
+  --exclude 'AGENTS.md' \
   --exclude 'scripts/' \
   --exclude 'build/' \
   --exclude '*.zip' \
